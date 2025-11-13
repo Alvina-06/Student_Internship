@@ -1,0 +1,32 @@
+### Add a new student
+POST http://127.0.0.1:5000/students
+Content-Type: application/json
+
+{
+    "name": "Alice",
+    "email": "alice@bmsce.ac.in",
+    "course": "Computer Science"
+}
+
+### Get all students
+GET http://127.0.0.1:5000/students
+
+### Add an internship
+POST http://127.0.0.1:5000/internships
+Content-Type: application/json
+
+{
+    "student_id": 1,
+    "company_name": "Infosys",
+    "domain": "Web Development",
+    "duration": "3 months",
+    "status": "Ongoing",
+    "performance_score": 9,
+    "start_date": "2025-06-01"
+}
+
+### Get all internships
+GET http://127.0.0.1:5000/internships
+
+### Get analytics
+GET http://127.0.0.1:5000/analytics
